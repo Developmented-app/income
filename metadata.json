@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Finance and Dividend Tracker",
+  "description": "កម្មវិធីគ្រប់គ្រងចំណូល ចំណាយ និងភាគលាប ប្រចាំខែឆ្នាំ ជាមួយប្រព័ន្ធសុវត្ថិភាពខ្ពស់ និងការនាំចេញជា Excel (Monthly/Yearly/Dividend Income \u0026 Expense Manager with high security and Excel export).",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
